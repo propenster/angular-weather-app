@@ -26,4 +26,11 @@ Assuming you've already installed the dependencies (`npm install`):
 * Run `npm run test`
 * or `ng test`
 
+## Hey Chris,
+- Just Review [my github profile - https://github.com/propenster](https://github.com/propenster)
+- Angular, TypeScript, C#, .NET Framework, .NET Core
+- I would like an interview for an internship at workiva please.
+- I can contribute from day one
+- Of course you should reject this PR but please read this.
+
 
